@@ -1,0 +1,86 @@
+{
+  "model": "saunet",
+  "name": "saunet-full",
+  "model_kwargs": {
+    "base": 16,
+    "drop_prob": 0.18,
+    "block_size": 7
+  },
+  "prep": {
+    "fov_pad": false,
+    "flatten": false
+  },
+  "input": "full",
+  "params": 536307,
+  "args": {
+    "model": "saunet",
+    "fold": "t1",
+    "data": "data",
+    "out": "runs",
+    "epochs": 100,
+    "full": true,
+    "patches": 3200,
+    "patch_size": 96,
+    "images": 80,
+    "full_size": 592,
+    "batch": 4,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "val_every": 2,
+    "base": null,
+    "drop_prob": 0.18,
+    "block_size": 7,
+    "fov_pad": false,
+    "flatten": false,
+    "tag": "",
+    "seed": 42
+  },
+  "split": {
+    "train": [
+      "21",
+      "22",
+      "23",
+      "24",
+      "29",
+      "30",
+      "31",
+      "32",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "val": [
+      "25",
+      "26",
+      "27",
+      "28"
+    ],
+    "test": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20"
+    ]
+  }
+}
