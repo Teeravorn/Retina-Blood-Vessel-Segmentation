@@ -7,6 +7,9 @@
 - The reported result is the ensemble (mean probability of the 5 fold models), threshold 0.5, FOV pixels only.
 
 ## Pipeline
+
+![SA-Unet](\figures\SA-Unet.png "SA-Unet")
+
 - **Preprocessing:** green channel → CLAHE (clip 2.0, 8×8) → gamma 1.2 → standardise inside the FOV.
 - **Model:** SA-UNet, 536,307 parameters. It has 3 down-samplings (16 → 128 channels), DropBlock (p 0.18, block 7) + BatchNorm, and spatial attention at the bottleneck.
 - **Training:**
